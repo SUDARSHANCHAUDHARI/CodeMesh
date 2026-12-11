@@ -30,8 +30,7 @@ This checklist tracks what must change before CodeMesh is ready for a public Git
 ## Before v1.0 Tag
 
 - [ ] Validate fresh-clone setup from `docs/install.md`.
-- [ ] Decide whether public launch is GitHub-only or npm-published.
-- [ ] If npm publishing is desired, remove `private: true` only after package metadata and `pnpm pack --dry-run` are clean.
+- [x] Decided 2026-11-07: source-install only, never npm-published. `private: true` stays.
 - [ ] Add screenshots or terminal recordings only after command docs are stable.
 - [ ] Review external plugin SDK boundaries and keep external code loading out unless intentionally included.
 
@@ -40,6 +39,5 @@ This checklist tracks what must change before CodeMesh is ready for a public Git
 - [ ] Hosted docs site.
 - [ ] Richer knowledge graph visualization.
 - [ ] Cross-platform test matrix for macOS, Linux, and Windows.
-- [ ] npm package publishing.
 - [ ] External plugin code loading and signed plugin policy.
 - [ ] Live Notion, NotebookLM, and GitHub Wiki sync providers.
